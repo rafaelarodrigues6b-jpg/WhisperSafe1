@@ -78,7 +78,7 @@ export default function HomeScreen({
             {greeting},
           </p>
           <h1 className="font-black text-2xl leading-tight" style={{ color: "#1e1e1e" }}>
-            {displayName} 👋
+            {displayName} 
           </h1>
         </div>
 
@@ -130,7 +130,7 @@ export default function HomeScreen({
           className="flex items-center justify-center flex-shrink-0 text-2xl"
           style={{ width: 56, height: 56, borderRadius: 18, background: "rgba(255,255,255,0.55)" }}
         >
-          📢
+          
         </div>
         <div>
           <p className="font-black text-base" style={{ color: "#1e1e1e" }}>
@@ -151,10 +151,10 @@ export default function HomeScreen({
 
       {/* 2-col grid */}
       <div className="grid grid-cols-2 gap-3 mb-4">
-        <Card emoji="📋" title="Status da denúncia" subtitle="Acompanhe seus registros" onClick={onStatus} bg={CARD_ALT} />
-        <Card emoji="👥" title="Comunidade" subtitle="Veja o que a escola compartilhou" onClick={onCommunity} bg={CARD_ALT} />
-        <Card emoji="🛡️" title="Dicas de segurança" subtitle="Aprenda a se proteger" onClick={onSecurity} bg={CARD_ALT} />
-        <Card emoji="🤝" title="Apoio emocional" subtitle="Fale com um orientador" onClick={onSupport} bg={CARD_ALT} />
+        <Card emoji="" title="Status da denúncia" subtitle="Acompanhe seus registros" onClick={onStatus} bg={CARD_ALT} />
+        <Card emoji="" title="Comunidade" subtitle="Veja o que a escola compartilhou" onClick={onCommunity} bg={CARD_ALT} />
+        <Card emoji="" title="Dicas de segurança" subtitle="Aprenda a se proteger" onClick={onSecurity} bg={CARD_ALT} />
+        <Card emoji="" title="Apoio emocional" subtitle="Fale com um orientador" onClick={onSupport} bg={CARD_ALT} />
       </div>
 
       {/* Banner */}
