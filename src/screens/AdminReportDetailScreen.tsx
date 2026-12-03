@@ -59,7 +59,7 @@ export default function AdminReportDetailScreen({ report, onBack, adminId, direc
   const timeline = [
     { id: "received", at: report.submittedAt, text: "Denúncia recebida · prazo inicial de 15 dias úteis" },
     ...(report.history ?? []),
-    ...(deadline.initialExpired && !closed ? [{ id: "deadline", at: deadline.initial.toISOString(), text: `Prazo inicial ultrapassado · Diretor notificado · prazo de 5 dias úteis${responsible ? ` · Responsável: ${responsible.nome}` : ""}` }] : []),
+    ...(deadline.initialExpired && !closed ? [{ id: "deadline", at: deadline.initial.toISOString(), text: `Prazo inicial  ultrapassado · Diretor notificado · prazo de 5 dias úteis${responsible ? ` · Responsável: ${responsible.nome}` : ""}` }] : []),
   ].sort((a, b) => new Date(a.at).getTime() - new Date(b.at).getTime())
 
   // Parse transcript into chat lines
