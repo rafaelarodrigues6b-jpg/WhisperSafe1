@@ -22,14 +22,14 @@ const affirmations = [
 
 const resources = [
   {
-    emoji: "📞",
+    emoji: "",
     title: "CVV — Centro de Valorização da Vida",
     desc: "Apoio emocional 24h por dia, 7 dias por semana.",
     contact: "188",
     type: "Ligue",
   },
   {
-    emoji: "👨‍👩‍👧",
+    emoji: "",
     title: "Conselho Tutelar",
     desc: "Protege os direitos de crianças e adolescentes.",
     contact: "Disque 100",
