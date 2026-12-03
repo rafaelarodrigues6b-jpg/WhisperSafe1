@@ -66,7 +66,7 @@ export default function EmotionalSupportScreen({
 
       {/* Header */}
       <div className="px-5 pt-3 pb-5">
-        <h1 className="font-black text-2xl" style={{ color: "#1e1e1e" }}>Apoio Emocional 🤝</h1>
+        <h1 className="font-black text-2xl" style={{ color: "#1e1e1e" }}>Apoio Emocional </h1>
         <p className="text-sm mt-1" style={{ color: "#9ab09a" }}>Você não precisa passar por isso sozinho(a).</p>
       </div>
 
