@@ -8,7 +8,7 @@ interface Props {
 const articles = [
   {
     id: "bullying",
-    emoji: "🚫",
+    emoji: "",
     category: "Bullying",
     title: "What is bullying and how to recognize it",
     preview: "Bullying is repeated aggressive behavior that involves a power imbalance. Learn the warning signs and how to protect yourself or others.",
@@ -18,7 +18,7 @@ const articles = [
   },
   {
     id: "cyber",
-    emoji: "💻",
+    emoji: "",
     category: "Cyberbullying",
     title: "Staying safe online and reporting digital harassment",
     preview: "Cyberbullying happens on social media, messaging apps, and gaming platforms. Know your rights and what steps to take.",
@@ -28,7 +28,7 @@ const articles = [
   },
   {
     id: "emotional",
-    emoji: "💛",
+    emoji: "",
     category: "Emotional Abuse",
     title: "Recognizing emotional and verbal abuse at school",
     preview: "Emotional abuse can be subtle — name-calling, humiliation, or exclusion. Your feelings are valid. Here is how to seek help.",
@@ -38,7 +38,7 @@ const articles = [
   },
   {
     id: "rights",
-    emoji: "⚖️",
+    emoji: "",
     category: "Student Rights",
     title: "Your rights as a student in school",
     preview: "Every student has the right to a safe, inclusive learning environment. Learn about laws and protections that apply to you.",
@@ -48,7 +48,7 @@ const articles = [
   },
   {
     id: "help",
-    emoji: "🤝",
+    emoji: "",
     category: "How to Seek Help",
     title: "Steps to take when you need support",
     preview: "From talking to a trusted adult to submitting a formal report — here are clear, practical steps you can take today.",
