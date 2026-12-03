@@ -10,37 +10,37 @@ const CARD_ALT = "#eaf2e6"
 const tips = [
   {
     id: "bullying",
-    emoji: "🚫",
+    emoji: "",
     title: "O que é bullying?",
     body: "Bullying é quando alguém repete ações agressivas — palavras, gestos ou exclusão — contra outra pessoa que tem dificuldade de se defender. Não é brincadeira, é violência.",
   },
   {
     id: "cyber",
-    emoji: "💻",
+    emoji: "",
     title: "Cyberbullying",
     body: "Acontece pela internet: mensagens ofensivas, fotos sem autorização, exclusão de grupos ou perfis falsos. Se isso acontecer com você, guarde as provas (prints) e conte para um adulto de confiança.",
   },
   {
     id: "trusted",
-    emoji: "🧑‍🤝‍🧑",
+    emoji: "",
     title: "Fale com alguém de confiança",
     body: "Um familiar, professor, orientador ou amigo próximo pode ajudar. Você não precisa enfrentar isso sozinho(a). Guardar segredo sobre situações de violência não é obrigação sua.",
   },
   {
     id: "report",
-    emoji: "📢",
+    emoji: "",
     title: "Como denunciar com segurança",
     body: "Use o Disque Denúncia deste aplicativo. Você pode ser anônimo(a). Quanto mais detalhes você fornecer (data, local, o que aconteceu), mais a escola consegue agir.",
   },
   {
     id: "rights",
-    emoji: "⚖️",
+    emoji: "",
     title: "Seus direitos como estudante",
     body: "Todo aluno tem direito a um ambiente escolar seguro e respeitoso. A escola é obrigada por lei a investigar casos de violência e tomar medidas. Você pode exigir isso.",
   },
   {
     id: "react",
-    emoji: "💪",
+    emoji: "",
     title: "O que fazer na hora",
     body: "Tente manter a calma, afaste-se da situação se for seguro, não revide com violência e procure um adulto imediatamente. Documentar o que aconteceu também ajuda muito.",
   },
@@ -71,7 +71,7 @@ export default function SecurityHintsScreen({ onBack }: Props) {
       {/* Header */}
       <div className="px-5 pt-3 pb-6">
         <h1 className="font-black text-2xl" style={{ color: "#1e1e1e" }}>
-          Dicas de Segurança 🛡️
+          Dicas de Segurança 
         </h1>
         <p className="text-sm mt-1" style={{ color: "#9ab09a" }}>
           Informação protege. Toque em cada card para ler mais.
@@ -119,7 +119,7 @@ export default function SecurityHintsScreen({ onBack }: Props) {
           className="rounded-3xl px-5 py-4 mt-2 flex items-start gap-4"
           style={{ background: "#fff0e8", border: "1.5px solid #f5d9c8" }}
         >
-          <span className="text-2xl flex-shrink-0">🆘</span>
+          <span className="text-2xl flex-shrink-0"></span>
           <div>
             <p className="font-black text-sm" style={{ color: "#c05a2a" }}>
               Em perigo imediato?
