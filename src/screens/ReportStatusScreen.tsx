@@ -181,7 +181,7 @@ export default function ReportStatusScreen({ reports, onBack, onSend, now }: Pro
       </div>
 
       <div className="px-5 pt-3 pb-5">
-        <h1 className="font-black text-2xl" style={{ color: "#1e1e1e" }}>Status da Denúncia 📋</h1>
+        <h1 className="font-black text-2xl" style={{ color: "#1e1e1e" }}>Status da Denúncia </h1>
         <p className="text-sm mt-1" style={{ color: "#9ab09a" }}>
           {reports.length === 0
             ? "Você ainda não fez nenhuma denúncia."
