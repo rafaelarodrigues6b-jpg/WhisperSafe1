@@ -56,10 +56,21 @@ export default function AdminReportDetailScreen({ report, onBack, adminId, direc
   const responsible = ADMIN_ACCOUNTS.find((a) => a.id === report.responsibleId)
   const owner = !director && !!adminId && adminId === report.responsibleId
   const closed = report.status === "Respondida" || report.status === "Encerrada"
+  const formattedDeadlineLabel = deadlineLabel(report, now).replace(
+    "Prazo extraordinário ultrapassado",
+    "Prazo inicial ultrapassado"
+  )
+
   const timeline = [
     { id: "received", at: report.submittedAt, text: "Denúncia recebida · prazo inicial de 15 dias úteis" },
     ...(report.history ?? []),
-    ...(deadline.initialExpired && !closed ? [{ id: "deadline", at: deadline.initial.toISOString(), text: `Prazo inicial  ultrapassado · Diretor notificado · prazo de 5 dias úteis${responsible ? ` · Responsável: ${responsible.nome}` : ""}` }] : []),
+    ...(deadline.initialExpired && !closed
+      ? [{
+          id: "deadline",
+          at: deadline.initial.toISOString(),
+          text: `Prazo inicial ultrapassado · Diretor notificado · prazo de 5 dias úteis${responsible ? ` · Responsável: ${responsible.nome}` : ""}`,
+        }]
+      : []),
   ].sort((a, b) => new Date(a.at).getTime() - new Date(b.at).getTime())
 
   // Parse transcript into chat lines
@@ -104,7 +115,7 @@ export default function AdminReportDetailScreen({ report, onBack, adminId, direc
           <p className="text-xs font-black uppercase tracking-widest text-sage-600">Acompanhamento</p>
           <p className="mt-2 text-sm font-black text-sage-900">Responsável: {responsible?.nome ?? "Aguardando coordenador"}</p>
           <div className={`mt-3 rounded-2xl px-4 py-3 text-sm font-black ${report.forwardedAt ? "bg-neutral-100 text-neutral-700" : deadline.phase === "closed" ? "bg-sage-100 text-sage-800" : deadline.phase === "normal" ? "bg-sage-50 text-sage-800" : "bg-orange-50 text-orange-800"}`}>
-            {deadlineLabel(report, now)}
+            {formattedDeadlineLabel}
             {!closed && !report.forwardedAt && <span className="mt-1 block text-xs font-semibold">{deadline.phase === "extra" || deadline.phase === "escalate" ? `Prazo inicial encerrado em ${deadline.initial.toLocaleDateString("pt-BR")}. Prazo extra até ${deadline.extra.toLocaleDateString("pt-BR")}.` : `15 dias úteis · até ${deadline.initial.toLocaleDateString("pt-BR")}`}</span>}
           </div>
           <div className="mt-4 flex flex-wrap gap-2">
