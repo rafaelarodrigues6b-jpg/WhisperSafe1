@@ -149,6 +149,10 @@ export default function AdminHomeScreen({
         ) : (
           filtered.map((report) => {
             const sc = statusStyle(report.status)
+            const formattedDeadlineLabel = deadlineLabel(report, now).replace(
+              "Prazo extraordinário ultrapassado",
+              "Prazo inicial ultrapassado"
+            )
             return (
               <div key={report.id} className="rounded-3xl overflow-hidden" style={{ background: "#ffffff", border: "1.5px solid #dce9d8" }}>
                 <button onClick={() => onSelect(report.id)} className="w-full px-5 py-4 text-left active:opacity-75">
@@ -163,7 +167,7 @@ export default function AdminHomeScreen({
                   </div>
                   <p className="text-sm font-semibold mb-1" style={{ color: "#2a2a2a" }}>{report.type}</p>
                   <p className="text-xs font-bold text-sage-700">Responsável: {ADMIN_ACCOUNTS.find((a) => a.id === report.responsibleId)?.nome ?? "Não atribuído"}</p>
-                  <p className={`mt-1 text-xs font-black ${reportDeadline(report, now).initialExpired && reportDeadline(report, now).phase !== "closed" ? "text-orange-700" : "text-sage-700"}`}>{deadlineLabel(report, now)}</p>
+                  <p className={`mt-1 text-xs font-black ${reportDeadline(report, now).initialExpired && reportDeadline(report, now).phase !== "closed" ? "text-orange-700" : "text-sage-700"}`}>{formattedDeadlineLabel}</p>
                   <div className="flex items-center gap-1.5 mb-1">
                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#8aad84" strokeWidth="2.5" strokeLinecap="round">
                       <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" /><circle cx="12" cy="7" r="4" />
